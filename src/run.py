@@ -3,10 +3,10 @@ from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 
-from data import get_data
-from features import make_features
-from models import fit_ridge, ridge_forecast_recursive, fit_sarimax, save_model, load_model
-from backtest import rolling_origin_backtest
+from .data import get_data
+from .features import make_features
+from .models import fit_ridge, ridge_forecast_recursive, fit_sarimax, save_model, load_model
+from .backtest import rolling_origin_backtest
 
 def main():
     ap = argparse.ArgumentParser()

@@ -17,7 +17,7 @@ def load_meteostat(city="Berlin", start="2015-01-01"):
         "Jerusalem": (31.7683, 35.2137),
         "Haifa": (32.7940, 34.9896),
     }
-    lat, lon = cities.get(city, cities["Berlin"])
+    lat, lon = cities.get(city, cities["TelAviv"])
     location = Point(lat, lon)
     df = Daily(location, pd.Timestamp(start), pd.Timestamp.today()).fetch()
     # Use average daily temperature column (tavg in °C)
